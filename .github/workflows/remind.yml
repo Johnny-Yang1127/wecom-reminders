@@ -1,0 +1,31 @@
+name: wecom-reminders
+
+on:
+  schedule:
+    # 每 5 分钟检查一次（GitHub Actions 最小间隔，实际可能延迟几分钟）
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check due reminders and push to WeCom
+        env:
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+        run: python3 check_reminders.py
+
+      - name: Commit sent status
+        run: |
+          if [ -n "$(git status --porcelain reminders.json)" ]; then
+            git config user.name "reminder-bot"
+            git config user.email "reminder-bot@users.noreply.github.com"
+            git add reminders.json
+            git commit -m "chore: mark reminder sent"
+            git push
+          fi
