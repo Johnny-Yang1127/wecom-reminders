@@ -63,6 +63,9 @@
     "id": "r1225164658",
     "at": "2026-12-25T16:52:00+08:00",
     "text": "锻炼健身+晚上看DSH资料",
-    "sent": false
+    "sent": true,
+    "sent_wecom": true,
+    "sent_mail": true,
+    "sent_at": "2026-12-25T16:52:21.530249+08:00"
   }
 ]
