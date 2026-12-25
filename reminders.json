@@ -10,6 +10,8 @@
     "id": "t4",
     "at": "2026-12-25T10:36:00+08:00",
     "text": "测试提醒：电脑端一句指令→手机企业微信已打通",
-    "sent": false
+    "sent": true,
+    "sent_at": "2026-12-25T10:57:00+08:00",
+    "note": "补发 via wecom connector (schedule delayed)"
   }
 ]
