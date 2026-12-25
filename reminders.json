@@ -13,5 +13,11 @@
     "sent": true,
     "sent_at": "2026-12-25T10:57:00+08:00",
     "note": "补发 via wecom connector (schedule delayed)"
+  },
+  {
+    "id": "r1225121313",
+    "at": "2026-12-25T12:21:00+08:00",
+    "text": "端到端测试：手机锁屏应于 12:21 响铃震动",
+    "sent": false
   }
 ]
