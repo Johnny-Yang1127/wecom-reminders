@@ -18,6 +18,8 @@ jobs:
       - name: Check due reminders and push to WeCom
         env:
           WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          QQ_SMTP_USER: ${{ secrets.QQ_SMTP_USER }}
+          QQ_SMTP_AUTH: ${{ secrets.QQ_SMTP_AUTH }}
         run: python3 check_reminders.py
 
       - name: Commit sent status
